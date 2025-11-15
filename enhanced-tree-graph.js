@@ -5,7 +5,7 @@ const FALLBACK_PHOTO_URL = "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank
 const ROOT_NODE = {
   name: "NZS",
   lastName: "UW",
-  photo: "https://lh3.googleusercontent.com/d/1TWDfkF0CrSjLuZ3IQN49XyuJNUDYYCjW",
+  photo: "NZS_UW.jpg",
   isRoot: true
 };
 

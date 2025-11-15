@@ -298,9 +298,17 @@ body {
 }
 
 /* Responsive behavior */
-@media (max-width: 768px) {
-    .site-title {
+@media (max-width: 900px) {
+    .site-title, .logo-container {
         display: none;
     }
+
+    #navbarcontainer {
+        margin-left: 10px;
+    }
     
-    .control
+    .control-button {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}
